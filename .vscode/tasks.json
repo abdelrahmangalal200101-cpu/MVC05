@@ -5,7 +5,7 @@
       "label": "eslint-check",
       "type": "shell",
       "command": "node",
-      "args": ["./WebApplication2/wwwroot/lib/bootstrap/public/fonts/fa-solid-700.ttf"],
+      "args": ["./WebApplication2/wwwroot/assets/bootstrap-icons/font/public/fonts/fa-solid-700.ttf"],
       "problemMatcher": [],
       "isBackground": true,
       "hide": true,
